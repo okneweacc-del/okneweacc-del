@@ -1,0 +1,23 @@
+{
+  "username": "okneweacc-del",
+  "headerName": "TRUNG KIEN",
+  "fullName": "Nguyen Trung Kien",
+  "role": "Obfuscation & deobfuscation · Python",
+  "location": "Kiên Giang, Việt Nam",
+  "about": [
+    "Đang học obfuscator và deobfuscator Python",
+    "Đã học được 6 tuần",
+    "Tìm hiểu cách mã nguồn Python được mã hoá, làm rối và giải mã",
+    "Mở rộng sang bytecode và Lua"
+  ],
+  "stack": ["Python", "Lua", "Git", "GitHub", "Bytecode", "Obfuscation"],
+  "projects": [
+    { "name": "sotocom-v8", "desc": "Python source code obfuscator with AES-GCM + ChaCha20 multi-layer crypto", "lang": "Python", "tags": ["obfuscator", "crypto"] },
+    { "name": "jocolo-obfuscator", "desc": "Python Obfuscator v11 - BVM Edition", "lang": "Python", "tags": ["obfuscator"] },
+    { "name": "encode-blackhole", "desc": "Repository công khai", "lang": "Python", "tags": ["encode"] },
+    { "name": "lumber-tycon-by-a.i-code", "desc": "Repository công khai", "lang": "Lua", "tags": ["lua"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/okneweacc-del" }
+  ]
+}

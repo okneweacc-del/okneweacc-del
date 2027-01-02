@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="180" viewBox="0 0 630 180">
+<style>
+.f{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{animation:pop 12s infinite}
+.g{filter:url(#glow)}
+@keyframes pop{0%{opacity:0}6%,88%{opacity:1}96%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s{animation:none;opacity:1}}</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="630" height="180" rx="12" fill="#0A0A0A" stroke="#2A2A2A"/>
+<text class="f s" x="30" y="50" font-size="20" fill="#F5F5F5" style="animation-delay:0.20s" >sotocom-v8</text><text class="f s" x="30" y="90" font-size="14" fill="#8A8A8A" style="animation-delay:0.60s" >Python source code obfuscator with AES-GCM + ChaCha20 multi-layer crypto</text><text class="f s" x="30" y="150" font-size="14" fill="#8A8A8A" style="animation-delay:1.00s" >● Python   #obfuscator #crypto</text>
+</svg>
